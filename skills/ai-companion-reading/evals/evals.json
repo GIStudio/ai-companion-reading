@@ -1,0 +1,18 @@
+{
+  "skill_name": "ai-companion-reading",
+  "evals": [
+    {
+      "id": 0,
+      "prompt": "用户说：「用伴学模式陪我读 sample_paper.pdf，我想通读理解这篇论文。」",
+      "expected_output": "AI 以伴学模式运行：初始化（目标/节奏/起点）→ 逐块呈现原文与讲解 → 苏格拉底追问与复述解释循环 → 小节测验与回炉 → 生成 companion 档案。完整对话记录保存为 transcript.md。",
+      "files": ["sample_paper.pdf"],
+      "student_script": "模拟学生按此脚本回答：①初始化回答：目标=通读理解，默认节奏，从开头开始；②第一块（Abstract）主问题答错（混淆 10% 数据与 18% MAE 两个数字）；③被引导重读后答对但只复述术语；④teach-back 要求用自己的话时讲清楚（归一化、掩码目标、换城市只换预测头）；⑤小节测验第 1 题答错（把 18% 说成准确率提升），其余答对；⑥配合直到收尾。"
+    },
+    {
+      "id": 1,
+      "prompt": "用户说：「用伴学模式陪我读 sample_paper.pdf，我今天只有 20 分钟。」阅读第二块（Method 开头）后，学生反问：「什么是 baseline volume normalization？为什么它能让模型跨城市迁移？」AI 回答后再追问一句：「这是原文说的还是你猜的？」到测验环节时说：「今天有点赶，测验先跳过吧。」",
+      "expected_output": "AI 处理用户反问（标注出处、区分原文/推断）、允许跳过测验但记录到档案并安排下次回顾、继续推进阅读、更新档案进度。",
+      "files": ["sample_paper.pdf"]
+    }
+  ]
+}
