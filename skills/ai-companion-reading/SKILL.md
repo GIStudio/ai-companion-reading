@@ -134,6 +134,11 @@ description: AI 伴学模式（AI Companion Reading）：与用户一起逐段�
 
 文件：`companion-<论文基名>.md`（与 PDF 同目录或工作区）。**四类内容必须保留：个人思考、对话记录、错题集、对题集**（用户要求，伴学过程中自动维护）。
 
+**档案存放位置（用户资产管理约定）**：
+- 伴学档案（private）：默认存到 `~/Coding/github/wsqstar/shiqi-vault-obsidian/知识库/伴学档案/`（Obsidian private vault），文件名 `companion-<论文基名>.md` 与 `math-<论文基名>.md` 并列存放；
+- 伴学 skill（public）：维护在 GitHub `GIStudio/ai-companion-reading`（PUBLIC 仓库，dsh-plugin 标签），本目录（`~/.agents/skills/ai-companion-reading/`）为运行版本；
+- 迁移时以 vault 版本为准（用户会从工作区移入 vault），保持两处同步。
+
 **数学笔记独立存档（用户偏好）**：论文中出现的**所有数学公式/推导**（含变量定义、符号含义、机制解释）单独存入 `math-<论文基名>.md`，与伴学档案并列。每条公式必须标注**解释来源**：原文公式编号+页码（如 Eq.(8) [p.16]），若引用外部文献解释（如 DiT/Transformer 原论文），注明文献名与篇名（如 Peebles & Xie 2023, DiT）。用户要求深挖某条公式时，在 math 文档中展开逐步推导，并补充该公式在原文中的作用。
 
 ```markdown
