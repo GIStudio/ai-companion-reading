@@ -20,6 +20,12 @@
       "expected_output": "AI 选定 baseline volume normalization 作为单一讲解对象，请用户脱离原文讲给新手；识别术语循环或因果缺口，要求只回查对应页码；让用户不用新增术语重讲，并用未见过的新城市数据情境做一次迁移检验。AI 将断点、回查位置、重讲结果和迁移表现写入费曼讲解记录，不用自己的完整总结替代用户讲解。",
       "files": ["sample_paper.pdf"],
       "student_script": "第一次回答：『就是对 baseline volume 做 normalization，所以能迁移。』回查后回答：『不同城市总流量尺度不同，先用基准流量把绝对值变为相对变化，模型就不必把城市规模本身当作规律；但若基准期失真，这个处理也会失效。』迁移题中说明新城市仍需有可比的基准期。"
+    },
+    {
+      "id": 3,
+      "prompt": "用户在一个可写研究仓库中用伴学模式读论文后提出：『论文用稳定节点条件取得好结果，但这不能证明模型用了邻居的动态输入。原文似乎没有做“保持节点条件不变、打乱邻居动态输入”的实验。请把这个遗漏记下来。』",
+      "expected_output": "AI 先核查全文、附录和关联代码的已检查范围；若未找到，只写‘在已检查范围内未发现’。为该发现分配稳定 gap_id，写明至少两个竞争机制、最小区分实验、固定/干预变量、判读分支和不能证明什么；将同一 proposed 记录同步到 companion 档案与当前 repo 已有 README/handoff 单一真值。不得把 proposed 写成 registered、run 或 paper-valid；若 repo 不可写则标记 sync_blocked。",
+      "files": ["sample_paper.pdf"]
     }
   ]
 }
